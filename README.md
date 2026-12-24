@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Label Declaration Screening
 
 This tool screens a photo of a packaged-commodity label against the label-declaration rules of the
@@ -179,3 +180,6 @@ backend/
 frontend/         React + Vite + Tailwind dashboard (src/components/*)
 docs/             source rules PDF (reference only; never parsed at runtime)
 ```
+=======
+# CPC
+>>>>>>> 94d9381f1acf370fa5094e0fd817cf6787ec0d44
