@@ -1,0 +1,13 @@
+{
+  "description": "10 x 12 g does not add up to 100 g.",
+  "lines": [
+    "Detergent Powder",
+    "Net Wt 100 g (10 x 12 g)",
+    "MRP Rs 25 (incl. of all taxes)",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra"
+  ],
+  "expected": {
+    "R13_6": "REVIEW_REQUIRED"
+  }
+}

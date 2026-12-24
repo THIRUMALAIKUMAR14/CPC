@@ -1,0 +1,365 @@
+{
+  "label": "baseline",
+  "at": "2026-10-01T02:50:18+00:00",
+  "rules_version": "2026.09.30-1",
+  "fixtures": {
+    "fixtures": 26,
+    "rule_accuracy": 1.0,
+    "rules_checked": 155,
+    "confusion": {
+      "DETECTED -> DETECTED": 46,
+      "MISSING -> MISSING": 3,
+      "NOT_APPLICABLE -> NOT_APPLICABLE": 75,
+      "OCR_UNCERTAIN -> OCR_UNCERTAIN": 5,
+      "REVIEW_REQUIRED -> REVIEW_REQUIRED": 26
+    },
+    "field_match": "10/10",
+    "garbage_values_total": 0,
+    "regression_checks_passed": "10/10",
+    "rows": [
+      {
+        "fixture": "01_compliant_detergent",
+        "real_ocr": false,
+        "rules_checked": 23,
+        "rules_correct": 23,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 305
+      },
+      {
+        "fixture": "02_missing_mrp",
+        "real_ocr": false,
+        "rules_checked": 3,
+        "rules_correct": 3,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 18
+      },
+      {
+        "fixture": "03_mrp_without_tax_phrase",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 21
+      },
+      {
+        "fixture": "04_mrp_without_currency",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 22
+      },
+      {
+        "fixture": "05_food_biscuits",
+        "real_ocr": false,
+        "rules_checked": 9,
+        "rules_correct": 9,
+        "category": "food",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 19
+      },
+      {
+        "fixture": "06_imported_batteries",
+        "real_ocr": false,
+        "rules_checked": 9,
+        "rules_correct": 9,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 13
+      },
+      {
+        "fixture": "07_small_pack_exempt",
+        "real_ocr": false,
+        "rules_checked": 4,
+        "rules_correct": 4,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 4
+      },
+      {
+        "fixture": "08_small_tobacco_not_exempt",
+        "real_ocr": false,
+        "rules_checked": 3,
+        "rules_correct": 3,
+        "category": "tobacco",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 4
+      },
+      {
+        "fixture": "09_bulk_cement_50kg",
+        "real_ocr": false,
+        "rules_checked": 4,
+        "rules_correct": 4,
+        "category": "cement",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 3
+      },
+      {
+        "fixture": "10_low_confidence_net_qty",
+        "real_ocr": false,
+        "rules_checked": 3,
+        "rules_correct": 3,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 12
+      },
+      {
+        "fixture": "11_poor_image_missing",
+        "real_ocr": false,
+        "rules_checked": 4,
+        "rules_correct": 4,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 7
+      },
+      {
+        "fixture": "12_wrong_units_and_wording",
+        "real_ocr": false,
+        "rules_checked": 5,
+        "rules_correct": 5,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 14
+      },
+      {
+        "fixture": "13_non_si_units",
+        "real_ocr": false,
+        "rules_checked": 4,
+        "rules_correct": 4,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 13
+      },
+      {
+        "fixture": "14_unknown_category",
+        "real_ocr": false,
+        "rules_checked": 7,
+        "rules_correct": 7,
+        "category": "unknown",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 10
+      },
+      {
+        "fixture": "15_wholesale",
+        "real_ocr": false,
+        "rules_checked": 5,
+        "rules_correct": 5,
+        "category": "general",
+        "package_type": "wholesale",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 6
+      },
+      {
+        "fixture": "16_partial_consumer_care",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 10
+      },
+      {
+        "fixture": "17_usp_mismatch",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 19
+      },
+      {
+        "fixture": "18_usp_wrong_unit",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 13
+      },
+      {
+        "fixture": "19_cosmetic_soap",
+        "real_ocr": false,
+        "rules_checked": 5,
+        "rules_correct": 5,
+        "category": "cosmetic_toiletry",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 13
+      },
+      {
+        "fixture": "20_user_fact_overrides",
+        "real_ocr": false,
+        "rules_checked": 4,
+        "rules_correct": 4,
+        "category": "food",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 12
+      },
+      {
+        "fixture": "21_multipack_consistent",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 8
+      },
+      {
+        "fixture": "22_multipack_inconsistent",
+        "real_ocr": false,
+        "rules_checked": 1,
+        "rules_correct": 1,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 7
+      },
+      {
+        "fixture": "23_presumed_manufacturer",
+        "real_ocr": false,
+        "rules_checked": 2,
+        "rules_correct": 2,
+        "category": "general",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 9
+      },
+      {
+        "fixture": "24_returnable_bottle",
+        "real_ocr": false,
+        "rules_checked": 3,
+        "rules_correct": 3,
+        "category": "food",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 5
+      },
+      {
+        "fixture": "25_alcohol_special_case",
+        "real_ocr": false,
+        "rules_checked": 2,
+        "rules_correct": 2,
+        "category": "alcohol",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [],
+        "ms": 7
+      },
+      {
+        "fixture": "dermiford_drug",
+        "real_ocr": true,
+        "rules_checked": 49,
+        "rules_correct": 49,
+        "category": "drug",
+        "package_type": "retail",
+        "garbage_values": [],
+        "regression_checks": [
+          {
+            "check": "package_type == retail",
+            "ok": true,
+            "got": "retail"
+          },
+          {
+            "check": "category in ['drug', 'unknown']",
+            "ok": true,
+            "got": "drug"
+          },
+          {
+            "check": "all rules NOT_APPLICABLE (drug exemption)",
+            "ok": true,
+            "got": [
+              "NOT_APPLICABLE"
+            ]
+          },
+          {
+            "check": "flag R26_c",
+            "ok": true,
+            "got": [
+              "image_quality",
+              "assumed_facts",
+              "R26_c"
+            ]
+          },
+          {
+            "check": "manufacturer_name contains 'Leeford Healthcare'",
+            "ok": true,
+            "got": "Leeford Healthcare Ltd."
+          },
+          {
+            "check": "mfg_date not in ['Batch No.']",
+            "ok": true,
+            "got": null
+          },
+          {
+            "check": "use_by not in ['Date ra']",
+            "ok": true,
+            "got": null
+          },
+          {
+            "check": "best_before not in ['Date ra']",
+            "ok": true,
+            "got": null
+          },
+          {
+            "check": "mrp not in ['4']",
+            "ok": true,
+            "got": null
+          },
+          {
+            "check": "manufacturer_name not in ['Tehsil-Baddi']",
+            "ok": true,
+            "got": "Leeford Healthcare Ltd."
+          }
+        ],
+        "ms": 46
+      }
+    ]
+  }
+}

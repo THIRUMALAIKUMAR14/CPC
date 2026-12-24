@@ -1,0 +1,39 @@
+{
+  "description": "Imported product sold by number; foreign manufacturer address lacks PIN.",
+  "lines": [
+    {
+      "text": "POWERCELL",
+      "h": 48
+    },
+    "AA Alkaline Batteries",
+    "Net Qty: 4 N",
+    "MRP Rs 240.00 incl. of all taxes",
+    "Unit sale price Rs 60.00 per unit",
+    "Mfg: 01/2026",
+    "Mfd by: Shenzhen Power Co. Ltd., Longgang District, Shenzhen",
+    "Country of Origin: China",
+    "Imported by: Volt Imports Pvt. Ltd.,",
+    "22 Nariman Point, Mumbai 400021, Maharashtra",
+    "Customer Care Cell: 022-66554433, care@voltimports.com"
+  ],
+  "expected": {
+    "R6_1_a_importer": "DETECTED",
+    "R6_1_aa": "DETECTED",
+    "R6_1_a": "DETECTED",
+    "R6_1_c": "DETECTED",
+    "R6_11": "DETECTED",
+    "R10_1": "REVIEW_REQUIRED",
+    "R13_2_3": "NOT_APPLICABLE",
+    "R13_5": "DETECTED",
+    "R6_3": "NOT_APPLICABLE"
+  },
+  "expected_facts": {
+    "is_imported": true,
+    "qty_kind": "number",
+    "commodity_category": "general"
+  },
+  "expected_fields": {
+    "country_of_origin": "China",
+    "importer_name": "Volt Imports Pvt. Ltd."
+  }
+}

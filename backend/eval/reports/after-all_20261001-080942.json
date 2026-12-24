@@ -1,0 +1,161 @@
+{
+  "label": "after-all",
+  "at": "2026-10-01T02:38:07+00:00",
+  "rules_version": "2026.09.30-1",
+  "real": {
+    "packets": 1,
+    "verified_packets": 0,
+    "gt_values_in_raw_ocr": null,
+    "per_field": {},
+    "rule_accuracy": null,
+    "confusion": {},
+    "false_missing": [],
+    "calibration": [],
+    "mean_seconds_per_packet": 68.12,
+    "model_load_seconds": 27.4,
+    "rows": [
+      {
+        "packet": "dermiford",
+        "photos": 5,
+        "seconds": 68.12,
+        "verified_gt": false,
+        "ocr": [
+          {
+            "side": "Front",
+            "lines": 6,
+            "mean_conf": 0.99,
+            "quality": "good",
+            "issues": [],
+            "seconds": 7.8
+          },
+          {
+            "side": "Back",
+            "lines": 32,
+            "mean_conf": 0.97,
+            "quality": "good",
+            "issues": [],
+            "seconds": 23.9
+          },
+          {
+            "side": "Side",
+            "lines": 27,
+            "mean_conf": 0.982,
+            "quality": "good",
+            "issues": [],
+            "seconds": 16.0
+          },
+          {
+            "side": "Bottom",
+            "lines": 4,
+            "mean_conf": 0.908,
+            "quality": "good",
+            "issues": [],
+            "seconds": 14.2
+          },
+          {
+            "side": "Other",
+            "lines": 2,
+            "mean_conf": 1.0,
+            "quality": "good",
+            "issues": [],
+            "seconds": 4.2
+          }
+        ],
+        "facts": {
+          "package_type": "retail",
+          "commodity_category": "drug"
+        },
+        "counts": {
+          "DETECTED": 0,
+          "MISSING": 0,
+          "REVIEW_REQUIRED": 0,
+          "NOT_APPLICABLE": 49,
+          "OCR_UNCERTAIN": 0
+        },
+        "fields": {
+          "manufacturer_name": {
+            "value": "Leeford Healthcare Ltd.",
+            "confidence": 0.981,
+            "source": "anchor"
+          },
+          "manufacturer_address": {
+            "value": "At: Plot No. 77, 78, 79-A, 79-B & 116, EpIp, Phase-II, Village-Thana, Tehsil-Baddi, Distt. Sotan (HP) -173205 India.",
+            "confidence": 0.9014,
+            "source": "anchor"
+          },
+          "net_quantity": {
+            "value": "15g",
+            "confidence": 0.9937,
+            "source": "pattern"
+          },
+          "mfg_date": {
+            "value": "08.2025",
+            "confidence": 0.9057,
+            "source": "pattern"
+          },
+          "use_by": {
+            "value": "07/2027",
+            "confidence": 0.8128,
+            "source": "pattern"
+          },
+          "mrp": {
+            "value": "110.00",
+            "confidence": 0.9827,
+            "source": "pattern"
+          },
+          "consumer_care_phone": {
+            "value": "1800-180-2322",
+            "confidence": 0.9992,
+            "source": "anchor"
+          },
+          "consumer_care_email": {
+            "value": "customercare@leeford.in",
+            "confidence": 0.9993,
+            "source": "anchor"
+          },
+          "generic_name": {
+            "value": "Cream",
+            "confidence": 0.9998,
+            "source": "pattern"
+          },
+          "product_name": {
+            "value": "Dermiford",
+            "confidence": 0.9998,
+            "source": "pattern"
+          },
+          "barcode": {
+            "value": "8904250643241",
+            "confidence": 0.99,
+            "source": "visual"
+          }
+        },
+        "garbage_values": [],
+        "confidence": {
+          "overall": 93,
+          "band": "High",
+          "components": {
+            "image_quality": 96,
+            "ocr_clarity": 98,
+            "extraction": null,
+            "decisiveness": null
+          },
+          "weakest_factor": "photo quality",
+          "tips": [
+            "All rules were exempted by the detected category: confirm the category is right."
+          ],
+          "basis": "classification",
+          "note": "Exemption decided by category; confirm category.",
+          "per_image": {
+            "Front": 99,
+            "Back": 99,
+            "Side": 99,
+            "Bottom": 94,
+            "Other": 91
+          },
+          "fields": {},
+          "meaning": "How reliable this screening result is, based on photo quality, OCR clarity and how clearly each declaration was found. It is NOT a compliance score."
+        }
+      }
+    ]
+  }
+}

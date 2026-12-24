@@ -1,0 +1,27 @@
+{
+  "description": "Net quantity read with low OCR confidence.",
+  "lines": [
+    {
+      "text": "SUPERWASH",
+      "h": 48
+    },
+    "Detergent Powder",
+    {
+      "text": "Net Wt. 500 g",
+      "confidence": 0.55
+    },
+    "MRP Rs 120.00 (incl. of all taxes)",
+    "Unit sale price Rs 0.24/g",
+    "Mfg: 05/2026",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra",
+    "Consumer Care: Customer Care Manager, Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC, Pune 411019",
+    "Ph: 1800-123-4567 Email: care@cleanhome.in"
+  ],
+  "expected": {
+    "R6_1_c": "OCR_UNCERTAIN",
+    "R13_2_3": "OCR_UNCERTAIN",
+    "R6_1_e": "DETECTED"
+  }
+}

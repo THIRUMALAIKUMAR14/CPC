@@ -1,0 +1,17 @@
+{
+  "description": "8 g pack: Rule 26(a) exempts the package from all rules.",
+  "lines": [
+    "Detergent Powder",
+    "Net Wt 8 g",
+    "MRP Rs 5"
+  ],
+  "expected": {
+    "R6_1_c": "NOT_APPLICABLE",
+    "R6_1_e": "NOT_APPLICABLE",
+    "R6_2": "NOT_APPLICABLE",
+    "R24_a": "NOT_APPLICABLE"
+  },
+  "expected_flags": [
+    "R26_a"
+  ]
+}

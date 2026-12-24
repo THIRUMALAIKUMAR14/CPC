@@ -1,0 +1,60 @@
+{
+  "description": "Fully declared retail detergent pack (general commodity).",
+  "lines": [
+    {
+      "text": "SUPERWASH",
+      "h": 48
+    },
+    "Detergent Powder",
+    "Net Wt. 500 g",
+    "MRP Rs 120.00 (incl. of all taxes)",
+    "Unit sale price Rs 0.24/g",
+    "Mfg: 05/2026",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra",
+    "Consumer Care: Customer Care Manager, Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC, Pune 411019",
+    "Ph: 1800-123-4567 Email: care@cleanhome.in",
+    "4006381333931"
+  ],
+  "expected": {
+    "R6_1_a": "DETECTED",
+    "R6_1_b": "DETECTED",
+    "R6_1_c": "DETECTED",
+    "R6_1_d": "DETECTED",
+    "R6_1_e": "DETECTED",
+    "R6_2": "DETECTED",
+    "R6_4A": "DETECTED",
+    "R6_11": "DETECTED",
+    "R9_4": "DETECTED",
+    "R10_1": "DETECTED",
+    "R11_when_packed": "DETECTED",
+    "R12_6": "DETECTED",
+    "R13_2_3": "DETECTED",
+    "R13_4": "DETECTED",
+    "R13_5": "DETECTED",
+    "R6_1_da": "NOT_APPLICABLE",
+    "R6_1_a_importer": "NOT_APPLICABLE",
+    "R24_a": "NOT_APPLICABLE",
+    "R25": "NOT_APPLICABLE",
+    "R7_2": "REVIEW_REQUIRED",
+    "R7_3": "REVIEW_REQUIRED",
+    "R10_2": "REVIEW_REQUIRED",
+    "R12_2": "REVIEW_REQUIRED"
+  },
+  "expected_facts": {
+    "commodity_category": "general",
+    "qty_kind": "mass",
+    "net_qty_base_value": 500.0,
+    "is_imported": false
+  },
+  "expected_fields": {
+    "manufacturer_name": "Clean Home Products Pvt. Ltd.",
+    "net_quantity": "500 g",
+    "mrp": "Rs 120.00",
+    "consumer_care_phone": "1800-123-4567",
+    "consumer_care_email": "care@cleanhome.in",
+    "generic_name": "Detergent Powder",
+    "barcode": "4006381333931"
+  }
+}

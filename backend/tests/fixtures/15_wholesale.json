@@ -1,0 +1,20 @@
+{
+  "description": "Wholesale package: Chapter III declarations.",
+  "lines": [
+    "WHOLESALE PACKAGE",
+    "Detergent Powder",
+    "Net Qty: 12 kg (24 x 500 g)",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra"
+  ],
+  "expected": {
+    "R24_a": "DETECTED",
+    "R24_b": "DETECTED",
+    "R24_c": "DETECTED",
+    "R6_1_e": "NOT_APPLICABLE",
+    "R6_1_c": "NOT_APPLICABLE"
+  },
+  "expected_facts": {
+    "package_type": "wholesale"
+  }
+}

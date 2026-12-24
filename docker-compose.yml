@@ -1,0 +1,33 @@
+# Optional container path. Local development uses setup + run_backend / run_frontend instead.
+#   docker compose up --build   ->  dashboard http://localhost:5173, API http://localhost:8000
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      ENABLE_LLM: ${ENABLE_LLM:-false}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    volumes:
+      - results:/app/data/results
+      - paddleocr-models:/root/.paddleocr   # OCR models download once (about 16 MB)
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  results:
+  paddleocr-models:

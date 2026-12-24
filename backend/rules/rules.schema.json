@@ -1,0 +1,370 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rules.schema.json",
+  "title": "Legal Metrology (Packaged Commodities) Rules - label declaration rule reference",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "metadata",
+    "status_definitions",
+    "condition_dsl",
+    "fact_definitions",
+    "chapter_applicability",
+    "exemptions",
+    "rules",
+    "reference_tables",
+    "omitted_provisions",
+    "out_of_scope_for_label_screening"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "source_document", "schema_version", "rules_version", "purpose"],
+      "properties": {
+        "title": { "type": "string" },
+        "source_document": { "type": "string" },
+        "amendments_considered_up_to": { "type": "string" },
+        "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "rules_version": { "type": "string", "minLength": 1 },
+        "extraction_method": { "type": "string" },
+        "purpose": { "type": "string" },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+
+    "status_definitions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["DETECTED", "MISSING", "REVIEW_REQUIRED", "NOT_APPLICABLE", "OCR_UNCERTAIN"],
+      "properties": {
+        "DETECTED": { "type": "string" },
+        "MISSING": { "type": "string" },
+        "REVIEW_REQUIRED": { "type": "string" },
+        "NOT_APPLICABLE": { "type": "string" },
+        "OCR_UNCERTAIN": { "type": "string" }
+      }
+    },
+
+    "condition_dsl": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["combinators", "operators", "unknown_fact_behaviour"],
+      "properties": {
+        "combinators": { "type": "array", "items": { "enum": ["all", "any", "not"] }, "uniqueItems": true },
+        "operators": {
+          "type": "array",
+          "items": { "enum": ["eq", "ne", "in", "not_in", "gt", "gte", "lt", "lte", "exists"] },
+          "uniqueItems": true
+        },
+        "example": { "$ref": "#/$defs/condition" },
+        "unknown_fact_behaviour": { "type": "string" }
+      }
+    },
+
+    "fact_definitions": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/fact_definition" }
+    },
+
+    "chapter_applicability": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rule_no", "title", "effect", "not_applicable_when", "source_text", "source_page"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "rule_no": { "type": "string" },
+          "title": { "type": "string" },
+          "effect": { "type": "string" },
+          "not_applicable_when": { "$ref": "#/$defs/condition" },
+          "source_text": { "type": "string" },
+          "source_page": { "$ref": "#/$defs/page" },
+          "amendment_note": { "type": "string" },
+          "engine_note": { "type": "string" }
+        }
+      }
+    },
+
+    "exemptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rule_no", "title", "exempt_when", "effect", "source_text", "source_page"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "rule_no": { "type": "string" },
+          "title": { "type": "string" },
+          "exempt_when": { "$ref": "#/$defs/condition" },
+          "effect": { "type": "string" },
+          "exception": { "type": "string" },
+          "source_text": { "type": "string" },
+          "source_page": { "$ref": "#/$defs/page" },
+          "amendment_note": { "type": "string" }
+        }
+      }
+    },
+
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/rule" }
+    },
+
+    "reference_tables": {
+      "type": "object",
+      "required": ["rule7_table_I", "third_schedule", "fourth_schedule"],
+      "properties": {
+        "rule7_table_I": {
+          "type": "object",
+          "required": ["title", "rows"],
+          "properties": {
+            "title": { "type": "string" },
+            "source_page": { "$ref": "#/$defs/page" },
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["pdp_area_cm2_gt", "pdp_area_cm2_lte", "min_height_mm_normal", "min_height_mm_blown_formed_moulded"],
+                "properties": {
+                  "pdp_area_cm2_gt": { "type": "number" },
+                  "pdp_area_cm2_lte": { "type": ["number", "null"] },
+                  "min_height_mm_normal": { "type": "number" },
+                  "min_height_mm_blown_formed_moulded": { "type": "number" }
+                }
+              }
+            },
+            "pdp_area_method_rule_7_4": { "type": "object", "additionalProperties": { "type": "string" } }
+          }
+        },
+        "third_schedule": {
+          "type": "object",
+          "required": ["title", "items"],
+          "properties": {
+            "title": { "type": "string" },
+            "source_page": { "$ref": "#/$defs/page" },
+            "items": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "fourth_schedule": {
+          "type": "object",
+          "required": ["title", "items"],
+          "properties": {
+            "title": { "type": "string" },
+            "source_page": { "$ref": "#/$defs/page" },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["commodity", "declare_in"],
+                "properties": {
+                  "commodity": { "type": "string" },
+                  "declare_in": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+                  "note": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title"],
+        "properties": { "title": { "type": "string" }, "source_page": { "$ref": "#/$defs/page" }, "rows": { "type": "array" } }
+      }
+    },
+
+    "omitted_provisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ref", "status", "engine_action"],
+        "properties": {
+          "ref": { "type": "string" },
+          "status": { "type": "string" },
+          "engine_action": { "type": "string" }
+        }
+      }
+    },
+
+    "out_of_scope_for_label_screening": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ref", "reason"],
+        "properties": { "ref": { "type": "string" }, "reason": { "type": "string" } }
+      }
+    }
+  },
+
+  "$defs": {
+    "id": { "type": "string", "pattern": "^R[0-9A-Za-z_]+$" },
+    "page": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["DETECTED", "MISSING", "REVIEW_REQUIRED", "NOT_APPLICABLE", "OCR_UNCERTAIN"] },
+
+    "fact_definition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["enum", "boolean", "number"] },
+        "values": { "type": "array", "minItems": 1, "items": { "type": "string" }, "uniqueItems": true },
+        "default": {},
+        "source": { "type": "string" },
+        "auto_hint": { "type": "string" },
+        "unit_note": { "type": "string" }
+      },
+      "if": { "properties": { "type": { "const": "enum" } } },
+      "then": { "required": ["values"] }
+    },
+
+    "condition": {
+      "oneOf": [
+        { "$ref": "#/$defs/cond_all" },
+        { "$ref": "#/$defs/cond_any" },
+        { "$ref": "#/$defs/cond_not" },
+        { "$ref": "#/$defs/cond_leaf" }
+      ]
+    },
+    "cond_all": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["all"],
+      "properties": { "all": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/condition" } } }
+    },
+    "cond_any": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["any"],
+      "properties": { "any": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/condition" } } }
+    },
+    "cond_not": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["not"],
+      "properties": { "not": { "$ref": "#/$defs/condition" } }
+    },
+    "cond_leaf": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fact"],
+      "minProperties": 2,
+      "maxProperties": 2,
+      "properties": {
+        "fact": { "type": "string", "minLength": 1 },
+        "eq": { "type": ["string", "number", "boolean"] },
+        "ne": { "type": ["string", "number", "boolean"] },
+        "in": { "type": "array", "minItems": 1 },
+        "not_in": { "type": "array", "minItems": 1 },
+        "gt": { "type": "number" },
+        "gte": { "type": "number" },
+        "lt": { "type": "number" },
+        "lte": { "type": "number" },
+        "exists": { "type": "boolean" }
+      }
+    },
+    "nullable_condition": {
+      "oneOf": [ { "type": "null" }, { "$ref": "#/$defs/condition" } ]
+    },
+
+    "format_check": {
+      "oneOf": [
+        { "enum": ["numeric_value_present", "standard_unit_present", "month_and_year_parseable", "date_parseable_or_relative_period"] },
+        {
+          "type": "object",
+          "required": ["check", "on_fail"],
+          "properties": {
+            "check": { "enum": ["amount_present", "indian_currency", "inclusive_of_all_taxes", "pin_code_present", "city_or_state_present", "pin_code_valid"] },
+            "on_fail": { "$ref": "#/$defs/status" },
+            "reason": { "type": "string" },
+            "patterns": { "type": "array", "items": { "type": "string" } },
+            "pattern": { "type": "string" },
+            "window_lines": { "type": "integer", "minimum": 0 },
+            "source": { "type": "string" },
+            "optional": { "type": "boolean" }
+          }
+        }
+      ]
+    },
+
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "chapter", "rule_no", "sub_rule", "title", "field", "requirement", "source_text", "source_page",
+        "in_force", "applicable_when", "exempt_when", "validation_type", "check_params", "check_mode", "severity"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "chapter": { "enum": ["II", "III", "IV"] },
+        "rule_no": { "type": "string" },
+        "sub_rule": { "type": "string" },
+        "title": { "type": "string" },
+        "field": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "requirement": { "type": "string" },
+        "source_text": { "type": "string" },
+        "source_page": { "$ref": "#/$defs/page" },
+        "in_force": { "type": "boolean" },
+        "amendment_note": { "type": "string" },
+        "applicable_when": { "$ref": "#/$defs/condition" },
+        "exempt_when": { "$ref": "#/$defs/nullable_condition" },
+        "exempt_reason": { "type": "string" },
+        "exempt_reason_map": { "type": "object", "additionalProperties": { "type": "string" } },
+        "other_law_note": { "type": "string" },
+        "other_law_proviso": { "type": "string" },
+        "special_cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["when", "status", "reason"],
+            "properties": {
+              "when": { "$ref": "#/$defs/condition" },
+              "status": { "$ref": "#/$defs/status" },
+              "reason": { "type": "string" }
+            }
+          }
+        },
+        "validation_type": {
+          "enum": ["presence", "presence_with_format", "manual_review", "visual_check", "numeric_check", "keyword_absence", "unit_check"]
+        },
+        "check_params": {
+          "type": "object",
+          "properties": {
+            "subfields": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+            "fallback_subfields": { "type": "array", "items": { "type": "string" } },
+            "subfields_any_of": { "type": "array", "items": { "type": "array", "minItems": 1, "items": { "type": "string" } } },
+            "applies_to_subfields": { "type": "array", "items": { "type": "string" } },
+            "accept_anchors": { "type": "array", "items": { "type": "string" } },
+            "match": { "enum": ["all", "any"] },
+            "format_checks": { "type": "array", "items": { "$ref": "#/$defs/format_check" } },
+            "fallback_status": { "$ref": "#/$defs/status" },
+            "partial_status": { "$ref": "#/$defs/status" },
+            "status_if_absent": { "$ref": "#/$defs/status" },
+            "position_status": { "$ref": "#/$defs/status" },
+            "on_fail": { "$ref": "#/$defs/status" },
+            "on_found": { "$ref": "#/$defs/status" },
+            "on_absent": { "$ref": "#/$defs/status" },
+            "on_mismatch": { "$ref": "#/$defs/status" },
+            "on_wrong_per_unit": { "$ref": "#/$defs/status" },
+            "on_fact_unknown": { "$ref": "#/$defs/status" },
+            "on_inconsistent": { "$ref": "#/$defs/status" },
+            "search_in": { "enum": ["net_quantity_context", "full_text"] },
+            "window_lines": { "type": "integer", "minimum": 0 },
+            "tolerance": { "type": "number", "minimum": 0 }
+          }
+        },
+        "check_mode": { "enum": ["automatic", "assisted", "manual"] },
+        "severity": { "enum": ["mandatory", "optional", "informational", "relaxation"] }
+      }
+    }
+  }
+}

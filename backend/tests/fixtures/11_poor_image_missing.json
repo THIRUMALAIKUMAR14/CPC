@@ -1,0 +1,23 @@
+{
+  "description": "Poor image: absent declarations become OCR_UNCERTAIN, not MISSING.",
+  "lines": [
+    "Detergent Powder",
+    "Net Wt. 500 g"
+  ],
+  "expected": {
+    "R6_1_e": "OCR_UNCERTAIN",
+    "R6_2": "OCR_UNCERTAIN",
+    "R6_1_a": "OCR_UNCERTAIN",
+    "R6_1_c": "DETECTED"
+  },
+  "image_quality": {
+    "quality": "poor",
+    "issues": [
+      "blurry",
+      "too dark"
+    ]
+  },
+  "expected_flags": [
+    "image_quality"
+  ]
+}

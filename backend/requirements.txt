@@ -1,0 +1,41 @@
+# Python 3.10 / 3.11 only (PaddlePaddle 2.6.2 wheels).
+# Versions below are the ones verified on Windows 11 + Python 3.11.16.
+
+# ---- Core (required) ----
+fastapi==0.142.2
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+pydantic==2.13.5
+pydantic-settings==2.15.0
+jsonschema==4.26.0
+rapidfuzz==3.14.6
+pint==0.25.3
+dateparser==1.4.3
+python-dotenv==1.2.3
+pytest==9.1.1
+httpx==0.28.1
+
+# ---- Auth & Database ----
+pymongo==4.18.3
+motor==3.7.1
+bcrypt==5.0.0
+pyjwt==2.15.1
+email-validator==2.3.0
+
+# ---- OCR stack (pinned) ----
+numpy==1.26.4
+protobuf==3.20.2            # paddlepaddle on Windows requires protobuf<=3.20.2
+paddlepaddle==2.6.2
+paddleocr==2.8.1
+# paddleocr also pulls opencv-python and opencv-contrib-python. Keep exactly ONE
+# OpenCV build: after installing, run
+#   pip uninstall -y opencv-python opencv-contrib-python opencv-python-headless
+#   pip install --no-deps opencv-python-headless==4.11.0.86
+opencv-python-headless==4.11.0.86
+
+# ---- Optional (the app starts without these) ----
+# pyzbar==0.1.9       barcode. Windows needs the VC++ 2013 x64 runtime (msvcr120.dll);
+#                     Linux needs libzbar0.
+# reportlab==5.0.1    PDF report
+# google-genai==2.25.0  only used when ENABLE_LLM=true. Replaces the deprecated
+#                     google-generativeai, whose protobuf>=5 requirement breaks paddlepaddle.

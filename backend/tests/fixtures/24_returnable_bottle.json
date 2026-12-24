@@ -1,0 +1,18 @@
+{
+  "description": "Returnable bottle: MRP may omit 'inclusive of all taxes' (Rule 8(2) relaxation).",
+  "lines": [
+    "Soft Drink",
+    "Returnable bottle",
+    "Net Vol 200 ml",
+    "MRP Rs 20"
+  ],
+  "expected": {
+    "R8_2": "DETECTED",
+    "R6_1_e": "DETECTED",
+    "R9_2": "REVIEW_REQUIRED"
+  },
+  "expected_facts": {
+    "is_returnable_refill_bottle": true,
+    "qty_kind": "volume"
+  }
+}

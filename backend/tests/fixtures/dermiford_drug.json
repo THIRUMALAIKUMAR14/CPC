@@ -1,0 +1,917 @@
+{
+ "description": "REAL packet: Dermiford Cream (Leeford Healthcare), 5 photos. Schedule H prescription drug. OCR output captured from analysis b55241d7c14a407f (PaddleOCR 2.8.1, before the Part B OCR changes). No user facts: tests auto-detection.",
+ "source": {
+  "analysis_id": "b55241d7c14a407f",
+  "ocr_engine": "PaddleOCR 2.8.1"
+ },
+ "images": [
+  {
+   "index": 0,
+   "filename": "m1.jpeg",
+   "side": "Back",
+   "width": 960,
+   "height": 1280,
+   "quality": {
+    "width": 960,
+    "height": 1280,
+    "blur_score": 788.9,
+    "brightness": 101.3,
+    "contrast": 203.0,
+    "mean_ocr_confidence": 0.938,
+    "quality": "good",
+    "issues": []
+   },
+   "line_count": 30
+  },
+  {
+   "index": 1,
+   "filename": "m5.jpeg",
+   "side": "Bottom",
+   "width": 1280,
+   "height": 960,
+   "quality": {
+    "width": 1280,
+    "height": 960,
+    "blur_score": 218.3,
+    "brightness": 92.3,
+    "contrast": 196.0,
+    "mean_ocr_confidence": null,
+    "quality": "poor",
+    "issues": [
+     "no text recognised"
+    ]
+   },
+   "line_count": 0
+  },
+  {
+   "index": 2,
+   "filename": "m4.jpeg",
+   "side": "Other",
+   "width": 1280,
+   "height": 960,
+   "quality": {
+    "width": 1280,
+    "height": 960,
+    "blur_score": 15.0,
+    "brightness": 99.8,
+    "contrast": 169.0,
+    "mean_ocr_confidence": 0.998,
+    "quality": "poor",
+    "issues": [
+     "very blurry"
+    ]
+   },
+   "line_count": 2
+  },
+  {
+   "index": 3,
+   "filename": "m3.jpeg",
+   "side": "Side",
+   "width": 1280,
+   "height": 960,
+   "quality": {
+    "width": 1280,
+    "height": 960,
+    "blur_score": 721.5,
+    "brightness": 96.2,
+    "contrast": 196.0,
+    "mean_ocr_confidence": 0.963,
+    "quality": "good",
+    "issues": []
+   },
+   "line_count": 27
+  },
+  {
+   "index": 4,
+   "filename": "m2.jpeg",
+   "side": "Front",
+   "width": 1280,
+   "height": 960,
+   "quality": {
+    "width": 1280,
+    "height": 960,
+    "blur_score": 445.7,
+    "brightness": 103.0,
+    "contrast": 203.0,
+    "mean_ocr_confidence": 0.966,
+    "quality": "good",
+    "issues": []
+   },
+   "line_count": 6
+  }
+ ],
+ "ocr_lines": [
+  {
+   "index": 0,
+   "text": "Dermiford",
+   "confidence": 0.9976,
+   "bbox": [
+    453.0,
+    9.0,
+    499.0,
+    253.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 1,
+   "text": "Cream",
+   "confidence": 0.997,
+   "bbox": [
+    420.0,
+    156.0,
+    449.0,
+    246.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 2,
+   "text": "1800-180-2322",
+   "confidence": 0.9911,
+   "bbox": [
+    330.0,
+    310.0,
+    356.0,
+    435.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 3,
+   "text": "Village-Thana,",
+   "confidence": 0.9795,
+   "bbox": [
+    420.0,
+    313.0,
+    445.0,
+    435.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 4,
+   "text": "Manufactured by:",
+   "confidence": 0.9622,
+   "bbox": [
+    560.0,
+    317.0,
+    584.0,
+    443.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 5,
+   "text": "Leeford",
+   "confidence": 0.998,
+   "bbox": [
+    518.0,
+    316.0,
+    559.0,
+    458.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 6,
+   "text": "At Plot No.777879-A",
+   "confidence": 0.9064,
+   "bbox": [
+    457.0,
+    313.0,
+    481.0,
+    507.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 7,
+   "text": "Visit us at: www.leeford.in",
+   "confidence": 0.9467,
+   "bbox": [
+    387.0,
+    315.0,
+    406.0,
+    516.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 8,
+   "text": "79-B&116EPIPPhase-",
+   "confidence": 0.892,
+   "bbox": [
+    439.0,
+    313.0,
+    465.0,
+    523.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 9,
+   "text": "Consumer Care (Toll Free No.)",
+   "confidence": 0.9487,
+   "bbox": [
+    349.0,
+    312.0,
+    372.0,
+    548.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 10,
+   "text": "Distt.Solan HP-173205 India.",
+   "confidence": 0.9489,
+   "bbox": [
+    401.0,
+    312.0,
+    430.0,
+    554.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 11,
+   "text": "Email: customercare@leeford.in",
+   "confidence": 0.9693,
+   "bbox": [
+    364.0,
+    310.0,
+    393.0,
+    558.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 12,
+   "text": "Leeford Healthcare Ltd.",
+   "confidence": 0.9613,
+   "bbox": [
+    478.0,
+    315.0,
+    507.0,
+    555.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 13,
+   "text": "Tehsil-Baddi,",
+   "confidence": 0.9815,
+   "bbox": [
+    424.0,
+    428.0,
+    439.0,
+    525.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 14,
+   "text": "8904250643241",
+   "confidence": 0.996,
+   "bbox": [
+    316.0,
+    650.0,
+    352.0,
+    903.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 15,
+   "text": "FOR EXTERNAL USE ONLY",
+   "confidence": 0.9433,
+   "bbox": [
+    540.0,
+    639.0,
+    569.0,
+    936.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 16,
+   "text": "Mfg.Lic.No.L/17/2023/MNB&",
+   "confidence": 0.9524,
+   "bbox": [
+    499.0,
+    635.0,
+    531.0,
+    947.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 17,
+   "text": "L/17/2024/MB",
+   "confidence": 0.9917,
+   "bbox": [
+    479.0,
+    767.0,
+    502.0,
+    909.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 18,
+   "text": "incl.",
+   "confidence": 0.9074,
+   "bbox": [
+    345.0,
+    990.0,
+    371.0,
+    1029.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 19,
+   "text": "MRP",
+   "confidence": 0.989,
+   "bbox": [
+    432.0,
+    990.0,
+    453.0,
+    1044.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 20,
+   "text": "Per Unit",
+   "confidence": 0.949,
+   "bbox": [
+    412.0,
+    992.0,
+    431.0,
+    1069.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 21,
+   "text": "ra",
+   "confidence": 0.5635,
+   "bbox": [
+    495.0,
+    993.0,
+    510.0,
+    1068.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 22,
+   "text": "Batch No.",
+   "confidence": 0.9173,
+   "bbox": [
+    551.0,
+    988.0,
+    577.0,
+    1080.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 23,
+   "text": "Mfg.Date",
+   "confidence": 0.9856,
+   "bbox": [
+    511.0,
+    991.0,
+    535.0,
+    1080.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 24,
+   "text": "Expiry Date",
+   "confidence": 0.9507,
+   "bbox": [
+    469.0,
+    990.0,
+    492.0,
+    1096.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 25,
+   "text": "4",
+   "confidence": 0.5925,
+   "bbox": [
+    436.0,
+    1053.0,
+    449.0,
+    1068.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 26,
+   "text": ".of all taxes",
+   "confidence": 0.9269,
+   "bbox": [
+    345.0,
+    1017.0,
+    371.0,
+    1124.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 27,
+   "text": "ON",
+   "confidence": 0.9942,
+   "bbox": [
+    451.0,
+    1173.0,
+    476.0,
+    1221.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 28,
+   "text": "FLAP",
+   "confidence": 0.9978,
+   "bbox": [
+    421.0,
+    1173.0,
+    447.0,
+    1237.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 29,
+   "text": "REFER",
+   "confidence": 0.9974,
+   "bbox": [
+    479.0,
+    1172.0,
+    507.0,
+    1260.0
+   ],
+   "image_index": 0
+  },
+  {
+   "index": 30,
+   "text": "Dermiford",
+   "confidence": 0.9981,
+   "bbox": [
+    487.0,
+    390.0,
+    900.0,
+    455.0
+   ],
+   "image_index": 2
+  },
+  {
+   "index": 31,
+   "text": "Cream",
+   "confidence": 0.9979,
+   "bbox": [
+    742.0,
+    480.0,
+    903.0,
+    536.0
+   ],
+   "image_index": 2
+  },
+  {
+   "index": 32,
+   "text": "Composition:",
+   "confidence": 0.9962,
+   "bbox": [
+    343.0,
+    299.0,
+    463.0,
+    318.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 33,
+   "text": "Dosage:As directed by the Physician.",
+   "confidence": 0.9539,
+   "bbox": [
+    812.0,
+    299.0,
+    1132.0,
+    318.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 34,
+   "text": "Clobetasol Propionate IP",
+   "confidence": 0.9685,
+   "bbox": [
+    343.0,
+    320.0,
+    549.0,
+    340.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 35,
+   "text": "0.05%w/w",
+   "confidence": 0.9225,
+   "bbox": [
+    644.0,
+    320.0,
+    736.0,
+    340.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 36,
+   "text": "Storage:Store at temperatures below25",
+   "confidence": 0.9727,
+   "bbox": [
+    811.0,
+    320.0,
+    1184.0,
+    345.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 37,
+   "text": "Neomycin Sulphate IP",
+   "confidence": 0.9727,
+   "bbox": [
+    343.0,
+    342.0,
+    525.0,
+    361.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 38,
+   "text": "Do not freeze.",
+   "confidence": 0.9619,
+   "bbox": [
+    811.0,
+    344.0,
+    935.0,
+    363.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 39,
+   "text": "Eq.to Neomycin",
+   "confidence": 0.9714,
+   "bbox": [
+    344.0,
+    364.0,
+    480.0,
+    383.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 40,
+   "text": "0.5%w/w",
+   "confidence": 0.9516,
+   "bbox": [
+    652.0,
+    364.0,
+    733.0,
+    383.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 41,
+   "text": "Keep the tube tightly closed after use.",
+   "confidence": 0.9442,
+   "bbox": [
+    811.0,
+    367.0,
+    1124.0,
+    386.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 42,
+   "text": "Dermiford",
+   "confidence": 0.998,
+   "bbox": [
+    71.0,
+    375.0,
+    288.0,
+    413.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 43,
+   "text": "Miconazole Nitrate IP",
+   "confidence": 0.9609,
+   "bbox": [
+    343.0,
+    386.0,
+    520.0,
+    404.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 44,
+   "text": "2%w/w",
+   "confidence": 0.9519,
+   "bbox": [
+    665.0,
+    386.0,
+    733.0,
+    408.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 45,
+   "text": "Keep all medicines out of reach of children.",
+   "confidence": 0.9623,
+   "bbox": [
+    811.0,
+    391.0,
+    1169.0,
+    410.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 46,
+   "text": "Chlorhexidine Gluconate Solution IP",
+   "confidence": 0.967,
+   "bbox": [
+    343.0,
+    408.0,
+    639.0,
+    425.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 47,
+   "text": "Avoid contact with eyes.",
+   "confidence": 0.9637,
+   "bbox": [
+    812.0,
+    416.0,
+    1013.0,
+    436.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 48,
+   "text": "Cream",
+   "confidence": 0.9981,
+   "bbox": [
+    200.0,
+    417.0,
+    284.0,
+    446.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 49,
+   "text": "Eq.to Chlorhexidine",
+   "confidence": 0.9531,
+   "bbox": [
+    343.0,
+    428.0,
+    508.0,
+    447.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 50,
+   "text": "0.2%w/w",
+   "confidence": 0.9753,
+   "bbox": [
+    652.0,
+    430.0,
+    733.0,
+    449.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 51,
+   "text": "Preservative:",
+   "confidence": 0.9931,
+   "bbox": [
+    343.0,
+    451.0,
+    452.0,
+    470.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 52,
+   "text": "SCHEDULE H PRESCRIPTION DRUG-CAUTION",
+   "confidence": 0.9624,
+   "bbox": [
+    820.0,
+    451.0,
+    1175.0,
+    470.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 53,
+   "text": "Not to be sold by retall without the prescnption",
+   "confidence": 0.939,
+   "bbox": [
+    824.0,
+    472.0,
+    1169.0,
+    492.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 54,
+   "text": "Chlorocresol IP",
+   "confidence": 0.949,
+   "bbox": [
+    343.0,
+    473.0,
+    469.0,
+    492.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 55,
+   "text": "0.1%w/w",
+   "confidence": 0.9489,
+   "bbox": [
+    652.0,
+    473.0,
+    733.0,
+    492.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 56,
+   "text": "of a Registered Medical Practiioner",
+   "confidence": 0.9028,
+   "bbox": [
+    863.0,
+    494.0,
+    1131.0,
+    511.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 57,
+   "text": "Cream base",
+   "confidence": 0.9755,
+   "bbox": [
+    341.0,
+    495.0,
+    444.0,
+    514.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 58,
+   "text": "q.s.",
+   "confidence": 0.9867,
+   "bbox": [
+    697.0,
+    496.0,
+    732.0,
+    517.0
+   ],
+   "image_index": 3
+  },
+  {
+   "index": 59,
+   "text": "Clobetasol PropionateNeomycin",
+   "confidence": 0.9404,
+   "bbox": [
+    77.0,
+    310.0,
+    698.0,
+    391.0
+   ],
+   "image_index": 4
+  },
+  {
+   "index": 60,
+   "text": "Miconazole Nitrate & Chlorhexidine Cream",
+   "confidence": 0.9593,
+   "bbox": [
+    103.0,
+    389.0,
+    847.0,
+    432.0
+   ],
+   "image_index": 4
+  },
+  {
+   "index": 61,
+   "text": "Dermiford",
+   "confidence": 0.9986,
+   "bbox": [
+    109.0,
+    476.0,
+    316.0,
+    517.0
+   ],
+   "image_index": 4
+  },
+  {
+   "index": 62,
+   "text": "Cream",
+   "confidence": 0.9983,
+   "bbox": [
+    229.0,
+    514.0,
+    311.0,
+    545.0
+   ],
+   "image_index": 4
+  },
+  {
+   "index": 63,
+   "text": "Leeford",
+   "confidence": 0.9987,
+   "bbox": [
+    1113.0,
+    552.0,
+    1239.0,
+    589.0
+   ],
+   "image_index": 4
+  },
+  {
+   "index": 64,
+   "text": "15 g",
+   "confidence": 0.9034,
+   "bbox": [
+    818.0,
+    567.0,
+    884.0,
+    606.0
+   ],
+   "image_index": 4
+  }
+ ],
+ "user_facts": {},
+ "expected_facts": {
+  "package_type": "retail"
+ },
+ "expected_category_in": [
+  "drug",
+  "unknown"
+ ],
+ "expected_when_drug": {
+  "all_status": "NOT_APPLICABLE",
+  "flag": "R26_c"
+ },
+ "expected_field_contains": {
+  "manufacturer_name": "Leeford Healthcare"
+ },
+ "forbidden_field_values": {
+  "mfg_date": [
+   "Batch No."
+  ],
+  "use_by": [
+   "Date ra"
+  ],
+  "best_before": [
+   "Date ra"
+  ],
+  "mrp": [
+   "4"
+  ],
+  "manufacturer_name": [
+   "Tehsil-Baddi"
+  ]
+ }
+}

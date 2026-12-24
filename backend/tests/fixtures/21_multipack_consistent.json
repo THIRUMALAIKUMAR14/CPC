@@ -1,0 +1,16 @@
+{
+  "description": "Supplementary declaration 10 x 10 g for a 100 g pack.",
+  "lines": [
+    "Detergent Powder",
+    "Net Wt 100 g (10 x 10 g)",
+    "MRP Rs 25 (incl. of all taxes)",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra"
+  ],
+  "expected": {
+    "R13_6": "DETECTED"
+  },
+  "expected_facts": {
+    "is_multipack_same_commodity": true
+  }
+}

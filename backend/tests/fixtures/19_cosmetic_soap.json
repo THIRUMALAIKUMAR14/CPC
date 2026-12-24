@@ -1,0 +1,29 @@
+{
+  "description": "Toilet soap: Third Schedule 'when packed' allowed, veg dot needs review, date under D&C Rules.",
+  "lines": [
+    {
+      "text": "FRESHGLOW",
+      "h": 48
+    },
+    "Toilet Soap",
+    "Net Wt 100 g (when packed)",
+    "MRP Rs 45.00 (incl. of all taxes)",
+    "Unit sale price Rs 0.45/g",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra",
+    "Consumer Care: Customer Care Manager, Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC, Pune 411019",
+    "Ph: 1800-123-4567 Email: care@cleanhome.in"
+  ],
+  "expected": {
+    "R11_when_packed": "NOT_APPLICABLE",
+    "R6_8": "REVIEW_REQUIRED",
+    "R6_1_d": "NOT_APPLICABLE",
+    "R6_1_c": "DETECTED",
+    "R6_11": "DETECTED"
+  },
+  "expected_facts": {
+    "commodity_category": "cosmetic_toiletry",
+    "is_third_schedule_item": true
+  }
+}

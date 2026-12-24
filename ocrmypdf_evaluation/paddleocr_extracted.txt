@@ -1,0 +1,37 @@
+=== PADDLEOCR EXTRACTED TEXT FROM PACKAGED COMMODITY LABELS ===
+
+--- Target: sample_front (Image: sample_front.jpg) ---
+OCR Processing Time: 11.3793 seconds
+Lines Count: 8
+
+01. [conf: 0.97] PREMIUM QUALITY
+02. [conf: 0.97] Organic Fertilizer
+03. [conf: 0.96] 100%Natural Soil Conditioner
+04. [conf: 0.94] NetQuantity.5 kg
+05. [conf: 0.99] Maximum Retail Price (MRP): Rs 480.00
+06. [conf: 0.97] (Inclusive of all taxes)
+07. [conf: 0.96] Unit Sale Price: Rs 96.00 / kg
+08. [conf: 0.99] CountryofOrigin: India
+
+============================================================
+
+--- Target: sample_back (Image: sample_back.jpg) ---
+OCR Processing Time: 7.9852 seconds
+Lines Count: 13
+
+01. [conf: 1.00] PRODUCT DECLARATIONS
+02. [conf: 1.00] Manufactured and Packed By.
+03. [conf: 0.99] GreenAgri Inputs Pvt Ltd.
+04. [conf: 0.99] batore, Tamil Nadu -641001
+05. [conf: 0.98] Industrial Estat
+06. [conf: 0.99] Consumer Care Cell:
+07. [conf: 1.00] Toll Free: 1800-425-9090
+08. [conf: 1.00] Email support@greenagriin
+09. [conf: 0.98] Website: ww.greenagri.in
+10. [conf: 0.99] Batch N GF2503
+11. [conf: 1.00] Date of Manufacture: 12/03/2025
+12. [conf: 1.00] Expiry Date: 12/03/2027
+13. [conf: 0.98] Best Before: 24 Months from Packing
+
+============================================================
+

@@ -1,0 +1,34 @@
+=== OCRmyPDF EXTRACTED TEXT & EXECUTION LOG ===
+
+OCRmyPDF Python Package Version: 17.13.0
+System Binary Dependency Status:
+  - tesseract: MISSING (Not found on system PATH)
+  - gs: MISSING (Not found on system PATH)
+  - gswin64c: MISSING (Not found on system PATH)
+  - gswin32c: MISSING (Not found on system PATH)
+  - qpdf: MISSING (Not found on system PATH)
+
+============================================================
+
+--- Target: sample_front (Image: sample_front.jpg) ---
+Image to PDF Pre-conversion Time: 0.1713 seconds
+Status: failed
+Error Type: MissingDependencyError
+Error Message: Could not find program 'tesseract' on the PATH
+Failure Cause: OCRmyPDF is a wrapper over Tesseract OCR and Ghostscript.
+Because 'tesseract.exe' is not present in Windows PATH, OCRmyPDF cannot
+perform optical character recognition on the PDF text layer.
+
+============================================================
+
+--- Target: sample_back (Image: sample_back.jpg) ---
+Image to PDF Pre-conversion Time: 0.0305 seconds
+Status: failed
+Error Type: MissingDependencyError
+Error Message: Could not find program 'tesseract' on the PATH
+Failure Cause: OCRmyPDF is a wrapper over Tesseract OCR and Ghostscript.
+Because 'tesseract.exe' is not present in Windows PATH, OCRmyPDF cannot
+perform optical character recognition on the PDF text layer.
+
+============================================================
+

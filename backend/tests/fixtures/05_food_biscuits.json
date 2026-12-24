@@ -1,0 +1,33 @@
+{
+  "description": "Food product: manufacturer/date/address checks defer to FSS Act (NOT_APPLICABLE).",
+  "lines": [
+    {
+      "text": "CRUNCHY",
+      "h": 48
+    },
+    "Glucose Biscuits",
+    "Net Wt 200 g",
+    "MRP Rs 30 (Inclusive of all taxes)",
+    "Unit sale price Rs 0.15/g",
+    "Best before 6 months from manufacture",
+    "Mfd by: Sunrise Foods Pvt. Ltd., 4 Industrial Estate, Indore 452001, Madhya Pradesh",
+    "Consumer Care: Customer Care Manager, Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC, Pune 411019",
+    "Ph: 1800-123-4567 Email: care@cleanhome.in"
+  ],
+  "expected": {
+    "R6_1_a": "NOT_APPLICABLE",
+    "R6_1_d": "NOT_APPLICABLE",
+    "R6_1_da": "NOT_APPLICABLE",
+    "R10_1": "NOT_APPLICABLE",
+    "R10_2": "NOT_APPLICABLE",
+    "R6_1_e": "DETECTED",
+    "R6_1_c": "DETECTED",
+    "R6_11": "DETECTED",
+    "R6_2": "DETECTED"
+  },
+  "expected_facts": {
+    "commodity_category": "food",
+    "may_become_unfit_for_human_consumption": true
+  }
+}

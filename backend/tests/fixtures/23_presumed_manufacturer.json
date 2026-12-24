@@ -1,0 +1,17 @@
+{
+  "description": "Company name and address without 'Mfd by' is presumed to be the manufacturer.",
+  "lines": [
+    "Detergent Powder",
+    "Net Wt. 500 g",
+    "MRP Rs 120.00 (incl. of all taxes)",
+    "Surat Chemicals Industries Pvt. Ltd., 5 Ring Road,",
+    "Surat 395002, Gujarat"
+  ],
+  "expected": {
+    "R6_1_a": "DETECTED",
+    "R10_1": "DETECTED"
+  },
+  "expected_fields": {
+    "manufacturer_name": "Surat Chemicals Industries Pvt. Ltd."
+  }
+}

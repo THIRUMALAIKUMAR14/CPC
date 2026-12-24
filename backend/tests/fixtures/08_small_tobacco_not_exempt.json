@@ -1,0 +1,16 @@
+{
+  "description": "Tobacco of 5 g is not exempt under Rule 26(a) proviso.",
+  "lines": [
+    "Chewing Tobacco",
+    "Net Wt 5 g",
+    "MRP Rs 10 (incl. of all taxes)"
+  ],
+  "expected": {
+    "R6_1_c": "DETECTED",
+    "R6_1_e": "DETECTED",
+    "R6_2": "MISSING"
+  },
+  "expected_facts": {
+    "commodity_category": "tobacco"
+  }
+}

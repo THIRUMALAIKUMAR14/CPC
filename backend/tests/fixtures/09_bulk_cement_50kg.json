@@ -1,0 +1,21 @@
+{
+  "description": "50 kg cement bag: Rule 3 takes it out of Chapter II.",
+  "lines": [
+    "Portland Cement",
+    "Net Wt 50 kg",
+    "MRP Rs 420 (incl. of all taxes)"
+  ],
+  "expected": {
+    "R6_1_c": "NOT_APPLICABLE",
+    "R6_1_e": "NOT_APPLICABLE",
+    "R6_2": "NOT_APPLICABLE",
+    "R24_a": "NOT_APPLICABLE"
+  },
+  "expected_facts": {
+    "commodity_category": "cement",
+    "net_qty_base_value": 50000.0
+  },
+  "expected_flags": [
+    "R3"
+  ]
+}

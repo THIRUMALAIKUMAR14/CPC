@@ -1,0 +1,21 @@
+{
+  "description": "Alcohol: MRP under State Excise law (special case) and no USP needed.",
+  "lines": [
+    {
+      "text": "ROYAL OAK",
+      "h": 48
+    },
+    "Whisky",
+    "Net Vol 750 ml",
+    "MRP Rs 900 (incl. of all taxes)",
+    "Mfd by: Clean Home Products Pvt. Ltd.,",
+    "Plot 12, MIDC Industrial Area, Pune 411019, Maharashtra"
+  ],
+  "expected": {
+    "R6_1_e": "REVIEW_REQUIRED",
+    "R6_11": "NOT_APPLICABLE"
+  },
+  "expected_facts": {
+    "commodity_category": "alcohol"
+  }
+}
